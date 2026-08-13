@@ -1,0 +1,18 @@
+{
+  "name": "plugin-lab",
+  "version": "0.1.0",
+  "description": "Checklist and workflow for publishing a Grok plugin to the official xAI marketplace.",
+  "author": {
+    "name": "Seong Gil Je",
+    "email": "rp0927@gmail.com",
+    "url": "https://github.com/rp0927"
+  },
+  "repository": "https://github.com/rp0927/grok-plugins",
+  "homepage": "https://github.com/rp0927/grok-plugins/tree/main/plugins/plugin-lab",
+  "license": "MIT",
+  "keywords": [
+    "plugin-lab",
+    "xai plugin marketplace",
+    "grok plugin submit"
+  ]
+}
