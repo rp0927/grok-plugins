@@ -9,8 +9,8 @@ Prepare a plugin for [xai-org/plugin-marketplace](https://github.com/xai-org/plu
 
 ## Paths
 
-- Plugin source repo: `/Users/gilje/src/grok-plugins`
-- Official catalog fork: `/Users/gilje/src/plugin-marketplace`
+- Plugin source repo: `/Users/gilje/42repos/grok-plugins`
+- Official catalog fork: `/Users/gilje/42repos/plugin-marketplace`
 - GitHub user: `rp0927`
 
 ## Steps
@@ -20,7 +20,7 @@ Prepare a plugin for [xai-org/plugin-marketplace](https://github.com/xai-org/plu
 3. Validate the plugin:
 
 ```bash
-grok plugin validate /Users/gilje/src/grok-plugins/plugins/<name>
+grok plugin validate /Users/gilje/42repos/grok-plugins/plugins/<name>
 ```
 
 4. Confirm the package has:
@@ -33,13 +33,13 @@ grok plugin validate /Users/gilje/src/grok-plugins/plugins/<name>
 5. Commit and push `rp0927/grok-plugins`. Then print the official catalog snippet:
 
 ```bash
-bash /Users/gilje/src/grok-plugins/scripts/print-official-entry.sh <name>
+bash /Users/gilje/42repos/grok-plugins/scripts/print-official-entry.sh <name>
 ```
 
 6. Sync the official fork before editing:
 
 ```bash
-cd /Users/gilje/src/plugin-marketplace
+cd /Users/gilje/42repos/plugin-marketplace
 git checkout main
 git fetch upstream
 git merge --ff-only upstream/main
@@ -51,7 +51,7 @@ git checkout -b add/<name>
 8. Regenerate and validate with the official scripts:
 
 ```bash
-cd /Users/gilje/src/plugin-marketplace
+cd /Users/gilje/42repos/plugin-marketplace
 python3 scripts/generate-plugin-index.py
 python3 scripts/validate-catalog.py
 python3 scripts/generate-plugin-index.py --check

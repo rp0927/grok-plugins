@@ -14,7 +14,7 @@ grok plugin install plugin-lab --trust
 Or from a local checkout:
 
 ```bash
-grok plugin marketplace add /Users/gilje/src/grok-plugins
+grok plugin marketplace add /Users/gilje/42repos/grok-plugins
 grok plugin install plugin-lab --trust
 ```
 
