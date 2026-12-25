@@ -32,4 +32,4 @@ python3 scripts/validate-catalog.py
 python3 scripts/generate-plugin-index.py --check
 ```
 
-Run them from `/Users/gilje/42repos/plugin-marketplace` after adding the catalog entry.
+Run them from `/Users/gilje/42repos/grok/plugin-marketplace` after adding the catalog entry.

@@ -72,7 +72,7 @@ bash scripts/check-ready.sh
 
 The official repo is an index. A PR adds one catalog entry that points at this repo + a pinned SHA + a subdirectory.
 
-Local official fork: `/Users/gilje/42repos/plugin-marketplace`  
+Local official fork: `/Users/gilje/42repos/grok/plugin-marketplace`  
 Fork on GitHub: https://github.com/rp0927/plugin-marketplace
 
 ```bash
@@ -84,7 +84,7 @@ bash scripts/sync-official-fork.sh
 
 # 3. in the fork: add the snippet to .grok-plugin/marketplace.json
 # 4. regenerate and validate
-cd /Users/gilje/42repos/plugin-marketplace
+cd /Users/gilje/42repos/grok/plugin-marketplace
 python3 scripts/generate-plugin-index.py
 python3 scripts/validate-catalog.py
 python3 scripts/generate-plugin-index.py --check

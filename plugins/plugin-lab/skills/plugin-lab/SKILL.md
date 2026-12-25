@@ -10,7 +10,7 @@ Prepare a plugin for [xai-org/plugin-marketplace](https://github.com/xai-org/plu
 ## Paths
 
 - Plugin source repo: `/Users/gilje/42repos/grok-plugins`
-- Official catalog fork: `/Users/gilje/42repos/plugin-marketplace`
+- Official catalog fork: `/Users/gilje/42repos/grok/plugin-marketplace`
 - GitHub user: `rp0927`
 
 ## Steps
@@ -39,7 +39,7 @@ bash /Users/gilje/42repos/grok-plugins/scripts/print-official-entry.sh <name>
 6. Sync the official fork before editing:
 
 ```bash
-cd /Users/gilje/42repos/plugin-marketplace
+cd /Users/gilje/42repos/grok/plugin-marketplace
 git checkout main
 git fetch upstream
 git merge --ff-only upstream/main
@@ -51,7 +51,7 @@ git checkout -b add/<name>
 8. Regenerate and validate with the official scripts:
 
 ```bash
-cd /Users/gilje/42repos/plugin-marketplace
+cd /Users/gilje/42repos/grok/plugin-marketplace
 python3 scripts/generate-plugin-index.py
 python3 scripts/validate-catalog.py
 python3 scripts/generate-plugin-index.py --check

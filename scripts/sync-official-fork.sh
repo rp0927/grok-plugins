@@ -2,7 +2,7 @@
 # Fast-forward the local official marketplace fork from upstream/main.
 set -euo pipefail
 
-fork="${PLUGIN_MARKETPLACE_DIR:-/Users/gilje/42repos/plugin-marketplace}"
+fork="${PLUGIN_MARKETPLACE_DIR:-/Users/gilje/42repos/grok/plugin-marketplace}"
 
 if [[ ! -d "$fork/.git" ]]; then
   echo "error: official fork not found at $fork" >&2
